@@ -30,3 +30,5 @@ All game and campaign artwork remains the property of its respective owner. This
 ## Hosting
 
 Publish `dist/` on any static host. `.openai/hosting.json`, when present, binds the private Sites preview. Keep the GitHub repository private unless the owner requests otherwise.
+
+Website imagery uses promotional character illustrations and standalone desert artwork. Do not include screenshots captured from the game.
